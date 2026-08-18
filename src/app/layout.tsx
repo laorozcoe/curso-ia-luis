@@ -14,11 +14,11 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Proyecto PCD",
-  description: "Proyecto creado desde la plantilla oficial de PCD",
+  title: "curso-ia-luis",
+  description: "descripcion nuevo proyecto",
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html
       lang="es"

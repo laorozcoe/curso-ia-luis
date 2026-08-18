@@ -1,7 +1,6 @@
-# Proyecto PCD
+# curso-ia-luis
 
-Proyecto Next.js creado desde la plantilla oficial `pcd-nextjs-template`.
-Consume el design system central `@laorozcoe/pcd-ui-components`.
+descripcion nuevo proyecto. Cliente/Área: USI.
 
 > **Antes de escribir código, lee `REGLAS_DE_DESARROLLO.md`.** Es obligatorio,
 > para personas y para agentes de IA. Para arrancar el proyecto,
